@@ -32,4 +32,4 @@
 - `git branch -d 作業ブランチ名`
 ### 9. PRをmergeした人がherokuへpushする
 - `git push heroku main`
-### 10. 2~8の手順を繰り返す
+### 10. 2~９の手順を繰り返す
